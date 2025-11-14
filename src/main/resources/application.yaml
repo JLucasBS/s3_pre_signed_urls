@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: s3-pre-signed-urls
+
+aws:
+  s3:
+    region: us-east-1
+    bucket-name: seu-bucket-aqui
